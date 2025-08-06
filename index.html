@@ -47,6 +47,7 @@
             max-width: 600px;
             text-align: center;
             border: 2px solid #ffa500;
+            width: 100%;
         }
         img {
             width: 100%;
@@ -80,9 +81,21 @@
             font-weight: bold;
             box-shadow: 0 5px 15px rgba(37,211,102,0.3);
             transition: background 0.3s ease;
+            display: inline-block;
+            max-width: 100%;
+            word-wrap: break-word;
         }
         .whatsapp-button:hover {
             background: #128c7e;
+        }
+        @media (max-width: 400px) {
+            .whatsapp-button {
+                padding: 12px 15px;
+                font-size: 1em;
+                border-radius: 40px;
+                display: block;
+                width: 100%;
+            }
         }
     </style>
 </head>
